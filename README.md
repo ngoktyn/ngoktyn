@@ -19,6 +19,16 @@
 <h3 id="-Contact-with-me">🤝🏻 &nbsp;Contact with Me</h3>
 <p align="center">
 </p>
+<h2 align="center">⌘ Commit Activity</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ngoktyn/ngoktyn/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ngoktyn/ngoktyn/output/pacman-contribution-graph.svg">
+    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/ngoktyn/ngoktyn/output/pacman-contribution-graph-dark.svg">
+  </picture>
+</p>
+
 <hr>
 <p>Credits: <a href="https://github.com/ngoktyn">ngoktyn</a></p>
 <p>Last Edited on: 01/10/2026</p> 
