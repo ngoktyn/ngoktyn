@@ -1,5 +1,12 @@
-<p><img src="./3b152e6a-dd4e-4f9a-ac04-2b32304c98b0.png" alt="Banner" width="100%"></p>
-<p><img alt="Night Coding" src="./assets/Hand%20Wave.gif" width="40" align="left"></p><h2>Hey there! I’m Ngọc Tuyền</h2><p></p>
+<p><img src="./571141dab2007fefb07c5ddeca3c2471.jpg" alt="Banner" width="100%"></p>
+<p>
+  <img alt="Hand Wave" src="./assets/Hand%20Wave.gif" width="40" align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1200&color=E6EDF3&vCenter=true&width=450&height=45&lines=Hey+there!+I'm+Ng%E1%BB%8Dc+Tuy%E1%BB%81n">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1200&color=1F2328&vCenter=true&width=450&height=45&lines=Hey+there!+I'm+Ng%E1%BB%8Dc+Tuy%E1%BB%81n">
+    <img alt="Hey there! I'm Ngọc Tuyền" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1200&color=58A6FF&vCenter=true&width=450&height=45&lines=Hey+there!+I'm+Ng%E1%BB%8Dc+Tuy%E1%BB%81n">
+  </picture>
+</p>
 <!-- ## 👋 &nbsp;Hey there! I'm Ngọc Tuyền -->
 <h3 id="-about-me">👨🏻‍💻 &nbsp;About Me</h3>
 <p>💡 &nbsp;I like to explore new technologies and develop software solutions and quick hacks.<br>
@@ -15,9 +22,24 @@
 <img src="https://img.shields.io/badge/-C++-05122A?style=flat&amp;logo=C%2B%2B&amp;logoColor=00599C" alt="C++">&nbsp;
 <img src="https://img.shields.io/badge/-Git-05122A?style=flat&amp;logo=git" alt="Git">&nbsp;
 <img src="https://img.shields.io/badge/-GitHub-05122A?style=flat&amp;logo=github" alt="GitHub">&nbsp;
-<img src="https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&amp;logo=visual-studio-code&amp;logoColor=007ACC" alt="Visual Studio Code">&nbsp;
-<h3 id="-Contact-with-me">🤝🏻 &nbsp;Contact with Me</h3>
+<img src="https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&amp;logo=visual-studio-code&amp;logoColor=007ACC" alt="Visual Studio Code">&nbsp;</p>
+
+<br clear="right"/>
+
+<h2 align="center">🤝 Connect</h2>
+
 <p align="center">
+  <a href="https://github.com/ngoktyn">
+    <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:ngoctuyen31031999@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/_ngoktyn_/">
+    <img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram" />
+  </a>
 </p>
 <h2 align="center">⌘ Commit Activity</h2>
 
